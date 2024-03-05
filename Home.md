@@ -1,5 +1,8 @@
 Welcome to the Algoritma-dan-Struktur-Data wiki!
 # Algoritma-dan-Struktur-Data
+Nama: Azarya E Banunaek
+Nim: 1206230013
+Kelas: DS-03-02
 # simple search dan binary search
   Algoritma bisa didefenisikan sebagai sekumpulan instruksi untuk menyelesaikan suatu task atau tugas tertentu. 
   
